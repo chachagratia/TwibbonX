@@ -1,0 +1,90 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* =========================
+   COMPONENTS
+   ========================= */
+@layer components {
+
+    /* === BUTTON SYSTEM === */
+    .btn {
+        padding: 12px 18px;
+        border-radius: 14px;
+        border: none;
+        font-weight: 600;
+        cursor: pointer;
+        transition: all 0.2s ease;
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+        gap: 6px;
+    }
+
+    .btn-primary {
+        background: #8670F5;
+        color: white;
+    }
+
+    .btn-secondary {
+        background: #53E0C2;
+        color: white;
+    }
+
+    .btn-warning {
+        background: #F8C146;
+        color: white;
+    }
+
+    .btn-dark {
+        background: #1E2D2F;
+        color: white;
+    }
+
+    .btn-outline {
+        background: #f1f5f9;
+        color: #1e293b;
+        border: 1px solid #e2e8f0;
+    }
+
+    .btn:hover {
+        transform: scale(0.97);
+        opacity: 0.9;
+    }
+
+    /* === TWIBBON CAROUSEL === */
+    .twibbon-carousel {
+        display: flex;
+        gap: 12px;
+        overflow-x: auto;
+        padding: 10px 0;
+        justify-content: center;
+        scrollbar-width: none;
+    }
+
+    .twibbon-carousel::-webkit-scrollbar {
+        display: none;
+    }
+
+    .twibbon-option {
+        width: 90px;
+        height: 90px;
+        object-fit: cover;
+        border-radius: 14px;
+        cursor: pointer;
+        border: 3px solid transparent;
+        flex-shrink: 0;
+        transition: all 0.2s ease;
+        background: #f8fafc;
+    }
+
+    .twibbon-option:hover {
+        transform: scale(1.05);
+    }
+
+    .twibbon-option.active {
+        border-color: #53E0C2;
+        box-shadow: 0 4px 14px rgba(83, 224, 194, 0.5);
+    }
+
+}
